@@ -1,0 +1,60 @@
+/* Write your code here */
+.carousel-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/reviews-bg.png');
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 150px;
+  align-items: center;
+}
+.heading {
+  font-family: 'roboto';
+  font-size: 36px;
+  color: #ffffff;
+}
+.review-card {
+  background-size: cover;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+}
+.avatar {
+  width: 25%;
+  max-width: 900px;
+}
+.review-content {
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+}
+.arrow {
+  color: #ffffff;
+  width: 30px;
+  outline: none;
+}
+.arrow-button {
+  outline: none;
+  border: 0px;
+  background-color: transparent;
+}
+.username {
+  color: #ffffff;
+  font-family: 'roboto';
+  font-size: 30px;
+}
+.company {
+  color: #171f46;
+  font-family: 'roboto';
+  font-size: 20px;
+}
+.description {
+  color: #171f46;
+  font-family: 'roboto';
+  font-size: 20px;
+}
